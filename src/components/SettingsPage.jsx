@@ -152,19 +152,19 @@ export default function SettingsPage() {
                 : 'Gemini API Key (Saved locally in your browser only)'}
             </label>
             <div className="flex flex-col sm:flex-row gap-2.5">
-              <div className="relative flex-1">
+              <div dir="ltr" className="relative flex-1">
                 <input
                   type={showKey ? 'text' : 'password'}
                   dir="ltr"
                   value={keyInput}
                   onChange={(e) => setKeyInput(e.target.value)}
                   placeholder="AIzaSy..."
-                  className="w-full ps-4 pe-11 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  className="w-full pl-4 pr-11 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-indigo-500"
                 />
                 <button
                   type="button"
                   onClick={() => setShowKey((s) => !s)}
-                  className="absolute end-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-indigo-500"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-indigo-500"
                   aria-label="Show or hide API key"
                 >
                   {showKey ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -273,7 +273,7 @@ export default function SettingsPage() {
             <span className="inline-flex items-center gap-1.5 text-slate-500 dark:text-slate-400">
               <ShieldCheck className="w-4 h-4 text-emerald-500" />
               {lang === 'ar'
-                ? 'مفتاحك لا يُرسل لأي خادم وسيط — الاتصال مباشر بين جهازك وGoogle Gemini.'
+                ? 'مفتاحك لا يُرسل لأي خادم وسيط — الاتصال مباشر بين جهازك و Google Gemini.'
                 : 'Your key stays in localStorage — requests go directly from your device to Google Gemini.'}
             </span>
             <a

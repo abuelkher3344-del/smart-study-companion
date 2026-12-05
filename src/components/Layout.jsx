@@ -126,7 +126,13 @@ export default function Layout({ children }) {
               </span>
               <span className="inline-flex items-center gap-1 text-orange-500 font-bold">
                 <Flame className="w-3.5 h-3.5" />
-                {gamification.streak} {t.status.streak}
+                {lang === 'ar'
+                  ? gamification.streak === 1
+                    ? 'يوم واحد'
+                    : gamification.streak === 2
+                    ? 'يومان متتاليان'
+                    : `${gamification.streak} ${t.status.streak}`
+                  : `${gamification.streak} ${t.status.streak}`}
               </span>
             </div>
           </div>
@@ -322,8 +328,8 @@ export default function Layout({ children }) {
                   >
                     <Icon className="w-5 h-5" />
                   </div>
-                  <span className="text-[10px] leading-tight truncate max-w-[64px]">
-                    {t.nav[id]}
+                  <span className="text-[11px] leading-tight whitespace-nowrap">
+                    {t.mobileNav?.[id] || t.nav[id]}
                   </span>
                 </button>
               );

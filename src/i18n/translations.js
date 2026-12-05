@@ -86,7 +86,7 @@ export const BADGES = [
   { id: 'first_summary', icon: '📝', ar: 'ملخص محترف', en: 'Master Summarizer', descAr: 'لخّص أول درس لك', descEn: 'Summarize your first lesson' },
   { id: 'flashcard_hero', icon: '🃏', ar: 'بطل البطاقات', en: 'Flashcard Hero', descAr: 'أتقن 5 بطاقات استذكار', descEn: 'Master 5 flashcards' },
   { id: 'quiz_ace', icon: '🎯', ar: 'عبقري الاختبارات', en: 'Quiz Ace', descAr: 'أكمل أول اختبار تجريبي', descEn: 'Complete your first practice quiz' },
-  { id: 'problem_solver', icon: '🧮', ar: 'خبير المسائل', en: 'Problem Solver', descAr: 'احل مسألة خطوة بخطوة', descEn: 'Solve a problem step-by-step' },
+  { id: 'problem_solver', icon: '🧮', ar: 'خبير المسائل', en: 'Problem Solver', descAr: 'حلّ مسألة خطوة بخطوة', descEn: 'Solve a problem step-by-step' },
   { id: 'focus_master', icon: '⏱️', ar: 'سيد التركيز', en: 'Focus Master', descAr: 'أكمل جلسة بومودورو أو مهمة', descEn: 'Complete a focus session or task' },
   { id: 'polyglot', icon: '🌍', ar: 'نجم اللغات', en: 'Language Star', descAr: 'تدرّب في قسم اللغات والإنجليزية', descEn: 'Practice in the Language Hub' },
 ];
@@ -117,6 +117,13 @@ export const UI_TEXT = {
       pomodoro: 'التركيز والجدول',
       language: 'اللغات والإنجليزية',
       settings: 'الإعدادات',
+    },
+    mobileNav: {
+      dashboard: 'الرئيسية',
+      summarizer: 'ملخص',
+      flashcards: 'البطاقات',
+      pomodoro: 'التركيز',
+      language: 'اللغات',
     },
     status: {
       demoActive: 'وضع التجربة الذكي',
@@ -182,6 +189,13 @@ export const UI_TEXT = {
       pomodoro: 'Focus & Plan',
       language: 'Language Hub',
       settings: 'Settings',
+    },
+    mobileNav: {
+      dashboard: 'Home',
+      summarizer: 'Summary',
+      flashcards: 'Cards',
+      pomodoro: 'Focus',
+      language: 'English',
     },
     status: {
       demoActive: 'Smart Demo Mode',
