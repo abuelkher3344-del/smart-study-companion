@@ -1,8 +1,12 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.abuelkher3344_del.twa",
-        "sha256_cert_fingerprints": ["9D:21:85:60:B1:DF:82:C0:43:B5:2B:48:4F:25:56:52:71:07:30:9A:99:BD:78:F7:20:DF:C4:63:46:00:C9:15"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.abuelkher3344_del.smartstudycompanion",
+      "sha256_cert_fingerprints": [
+        "C8:FC:2E:C3:87:38:96:0F:DB:8D:17:69:33:9B:3B:41:BF:F6:E4:8F:C1:7A:26:2F:C4:2B:ED:D1:28:0A:62:24"
+      ]
+    }
+  }
+]
