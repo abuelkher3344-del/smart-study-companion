@@ -1,12 +1,15 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.abuelkher3344_del.smartstudycompanion",
       "sha256_cert_fingerprints": [
         "C8:FC:2E:C3:87:38:96:0F:DB:8D:17:69:33:9B:3B:41:BF:F6:E4:8F:C1:7A:26:2F:C4:2B:ED:D1:28:0A:62:24"
       ]
-    }
+    },
+    "_google_play_sha256_ready_slot": "PASTE_GOOGLE_PLAY_APP_SIGNING_SHA256_INTO_sha256_cert_fingerprints_ABOVE"
   }
 ]
