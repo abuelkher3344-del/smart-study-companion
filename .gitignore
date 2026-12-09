@@ -25,3 +25,5 @@ logs
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+# Local secret codes and AdMob release info
+secret-codes-and-updates/
